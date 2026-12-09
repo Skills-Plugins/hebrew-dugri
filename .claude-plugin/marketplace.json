@@ -1,5 +1,5 @@
 {
-  "name": "hebrew-writing-kit",
+  "name": "hebrew-dugri",
   "owner": { "name": "eliranpv11" },
   "metadata": {
     "description": "Focused Hebrew writing skills, one per content type, plus rewrite and AI detection.",
@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "hebrew-writing-kit",
+      "name": "hebrew-dugri",
       "source": "./",
       "description": "7 focused Hebrew writing skills: Facebook post, LinkedIn post, short video script, blog post, email, rewrite, AI detection. Shared core rules: AI vocabulary blacklist, Israeli voice, rhythm, soul layer, 10-dimension self-audit.",
       "version": "1.0.0",

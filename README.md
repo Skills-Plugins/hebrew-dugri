@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# ✍️ hebrew-writing-kit
+# ✍️ hebrew-dugri
 
 **עברית שנשמעת כמו בן אדם. לא כמו צ'אט.**
 
@@ -45,21 +45,21 @@
 ### ב-Claude Code
 
 ```
-/plugin marketplace add eliranpv11/hebrew-writing-kit
-/plugin install hebrew-writing-kit@hebrew-writing-kit
+/plugin marketplace add eliranpv11/hebrew-dugri
+/plugin install hebrew-dugri@hebrew-dugri
 ```
 
 אחרי ההתקנה צריך לפתוח שיחה חדשה כדי שהסקילים ייטענו.
 
 ### באפליקציה של Claude (claude.ai או אפליקציית הדסקטופ)
 
-1. מורידים את הקובץ `hebrew-writing-kit.zip` מהגרסה האחרונה בעמוד [Releases](https://github.com/eliranpv11/hebrew-writing-kit/releases/latest).
+1. מורידים את הקובץ `hebrew-dugri.zip` מהגרסה האחרונה בעמוד [Releases](https://github.com/eliranpv11/hebrew-dugri/releases/latest).
 2. נכנסים בהגדרות לאזור הפלאגינים ומעלים את הקובץ.
 
 ### עדכון לגרסה חדשה
 
 ```
-/plugin marketplace update hebrew-writing-kit
+/plugin marketplace update hebrew-dugri
 ```
 
 ---
@@ -94,7 +94,7 @@
 ## מבנה המאגר
 
 ```
-hebrew-writing-kit/
+hebrew-dugri/
 ├── .claude-plugin/
 │   ├── plugin.json          הגדרות הפלאגין
 │   └── marketplace.json     מאפשר התקנה ישירה מ-GitHub
@@ -128,7 +128,7 @@ hebrew-writing-kit/
 לא. כותבים בעברית, כמו שמבקשים מחבר.
 
 **הסקילים שומרים משהו על המחשב?**
-רק קובץ קטן אחד: `~/.claude/hebrew-writing-kit/variation-log.json`. הוא שומר את המבנה של חמשת הטקסטים האחרונים, ולא את התוכן שלהם. כדי להתחיל מאפס מוסיפים `--fresh` לבקשה.
+רק קובץ קטן אחד: `~/.claude/hebrew-dugri/variation-log.json`. הוא שומר את המבנה של חמשת הטקסטים האחרונים, ולא את התוכן שלהם. כדי להתחיל מאפס מוסיפים `--fresh` לבקשה.
 
 **יש לי כבר את `hebrew-ghostwriter`. זה מתנגש?**
 לא מתנגש, אבל כדאי לבחור אחד. הערכה הזו מפרקת את אותה שיטה לסקילים קטנים לפי ערוץ, כך שכל סקיל טוען רק את מה שהוא צריך.

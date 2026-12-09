@@ -16,8 +16,8 @@ Runs in full before generating any content. Seven steps.
 ### Step P1-1 — Read the variation log
 
 Determine the log path:
-- Project-scoped: `.claude/hebrew-writing-kit/variation-log.json` (if `./.claude/` exists)
-- User-scoped fallback: `~/.claude/hebrew-writing-kit/variation-log.json`
+- Project-scoped: `.claude/hebrew-dugri/variation-log.json` (if `./.claude/` exists)
+- User-scoped fallback: `~/.claude/hebrew-dugri/variation-log.json`
 
 Use the Read tool to load the file.
 
