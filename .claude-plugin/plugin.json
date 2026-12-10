@@ -3,8 +3,8 @@
   "description": "Focused Hebrew writing skills that sound like a real Israeli, not AI: Facebook post, LinkedIn post, short video script, blog post, email, rewrite and AI detection. Built on the hebrew-ghostwriter 8-layer system.",
   "version": "1.0.0",
   "author": { "name": "eliranpv11" },
-  "homepage": "https://github.com/eliranpv11/hebrew-dugri",
-  "repository": "https://github.com/eliranpv11/hebrew-dugri",
+  "homepage": "https://github.com/Skills-Plugins/hebrew-dugri",
+  "repository": "https://github.com/Skills-Plugins/hebrew-dugri",
   "license": "MIT",
   "keywords": ["hebrew", "writing", "content", "facebook", "linkedin", "reels", "blog", "email", "humanize", "ai-detection"],
   "skills": [

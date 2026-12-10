@@ -45,7 +45,7 @@
 ### ב-Claude Code
 
 ```
-/plugin marketplace add eliranpv11/hebrew-dugri
+/plugin marketplace add Skills-Plugins/hebrew-dugri
 /plugin install hebrew-dugri@hebrew-dugri
 ```
 
@@ -53,7 +53,7 @@
 
 ### באפליקציה של Claude (claude.ai או אפליקציית הדסקטופ)
 
-1. מורידים את הקובץ `hebrew-dugri.zip` מהגרסה האחרונה בעמוד [Releases](https://github.com/eliranpv11/hebrew-dugri/releases/latest).
+1. מורידים את הקובץ `hebrew-dugri.zip` מהגרסה האחרונה בעמוד [Releases](https://github.com/Skills-Plugins/hebrew-dugri/releases/latest).
 2. נכנסים בהגדרות לאזור הפלאגינים ומעלים את הקובץ.
 
 ### עדכון לגרסה חדשה
